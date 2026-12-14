@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 1080 580" width="1080" height="580">
+<title>Jay Flow связывает работу команды</title>
+<rect x="0" y="0" width="1080" height="580" fill="#ffffff"/>
+<rect x="1" y="1" width="1078" height="578" rx="20" fill="#ffffff" stroke="#d8d8dc" stroke-width="1"/>
+<text x="48" y="77" fill="#343437" font-size="30" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">Jay Flow связывает работу команды</text>
+<path d="M48 105 L1032 105" stroke="#d8d8dc" stroke-width="2" fill="none"/>
+<rect x="48" y="171" width="255" height="86" rx="15" fill="#ffffff" stroke="#d8d8dc" stroke-width="2"/>
+<text x="67" y="213" fill="#343437" font-size="22" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">Исходные данные</text>
+<text x="67" y="242" fill="#343437" font-size="22" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">и задачи</text>
+<rect x="48" y="290" width="255" height="86" rx="15" fill="#ffffff" stroke="#d8d8dc" stroke-width="2"/>
+<text x="67" y="332" fill="#343437" font-size="22" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">CRM и рекламные</text>
+<text x="67" y="361" fill="#343437" font-size="22" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">данные</text>
+<path d="M310 264 L356 264" stroke="#a81c3e" stroke-width="3" fill="none"/>
+<path d="M365 264 L353 256 L353 272 Z" fill="#a81c3e"/>
+<path d="M310 333 L356 333" stroke="#a81c3e" stroke-width="3" fill="none"/>
+<path d="M365 333 L353 325 L353 341 Z" fill="#a81c3e"/>
+<rect x="372" y="168" width="320" height="212" rx="18" fill="#f8e9ed" stroke="#d8d8dc" stroke-width="2"/>
+<text x="398" y="227" fill="#a81c3e" font-size="27" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">Общий холст</text>
+<text x="398" y="282" fill="#343437" font-size="22" font-weight="400" font-family="Manrope,Inter,Arial,sans-serif">Этапы, модели</text>
+<text x="398" y="314" fill="#343437" font-size="22" font-weight="400" font-family="Manrope,Inter,Arial,sans-serif">и версии связаны</text>
+<text x="398" y="346" fill="#343437" font-size="22" font-weight="400" font-family="Manrope,Inter,Arial,sans-serif">в одном проекте</text>
+<path d="M700 264 L746 264" stroke="#a81c3e" stroke-width="3" fill="none"/>
+<path d="M755 264 L743 256 L743 272 Z" fill="#a81c3e"/>
+<rect x="762" y="171" width="270" height="205" rx="15" fill="#ffffff" stroke="#d8d8dc" stroke-width="2"/>
+<text x="784" y="217" fill="#a81c3e" font-size="22" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">Результаты</text>
+<text x="784" y="273" fill="#343437" font-size="21" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">Тексты и визуалы</text>
+<text x="784" y="308" fill="#343437" font-size="21" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">Видео и отчёты</text>
+<path d="M48 482 L1032 482" stroke="#d8d8dc" stroke-width="1" fill="none"/>
+<text x="48" y="522" fill="#66666b" font-size="20" font-weight="400" font-family="Manrope,Inter,Arial,sans-serif">Командные роли, права доступа и лимиты расходов</text>
+</svg>

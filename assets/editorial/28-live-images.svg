@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 1080 580" width="1080" height="580">
+<title>От статичного изображения к анимации</title>
+<rect x="0" y="0" width="1080" height="580" fill="#ffffff"/>
+<rect x="1" y="1" width="1078" height="578" rx="20" fill="#ffffff" stroke="#d8d8dc" stroke-width="1"/>
+<text x="48" y="77" fill="#343437" font-size="30" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">От статичного изображения к анимации</text>
+<path d="M48 105 L1032 105" stroke="#d8d8dc" stroke-width="2" fill="none"/>
+<rect x="105" y="168" width="360" height="238" rx="18" fill="#ffffff" stroke="#d8d8dc" stroke-width="2"/>
+<circle cx="400" cy="220" r="25" fill="#f5c5ce"/>
+<path d="M139 355 L225 283" stroke="#9ba7ae" stroke-width="6" fill="none"/>
+<path d="M225 283 L286 336" stroke="#9ba7ae" stroke-width="6" fill="none"/>
+<path d="M286 336 L355 256" stroke="#9ba7ae" stroke-width="6" fill="none"/>
+<path d="M355 256 L430 355" stroke="#9ba7ae" stroke-width="6" fill="none"/>
+<text x="132" y="197" fill="#66666b" font-size="21" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">Статичное</text>
+<rect x="615" y="168" width="360" height="238" rx="18" fill="#ffffff" stroke="#d8d8dc" stroke-width="2"/>
+<circle cx="910" cy="220" r="25" fill="#f5c5ce"/>
+<path d="M649 355 L735 283" stroke="#9ba7ae" stroke-width="6" fill="none"/>
+<path d="M735 283 L796 336" stroke="#9ba7ae" stroke-width="6" fill="none"/>
+<path d="M796 336 L865 256" stroke="#9ba7ae" stroke-width="6" fill="none"/>
+<path d="M865 256 L940 355" stroke="#9ba7ae" stroke-width="6" fill="none"/>
+<text x="642" y="197" fill="#a81c3e" font-size="21" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">Живое</text>
+<path d="M670 388 L688 388" stroke="#a81c3e" stroke-width="3" fill="none"/>
+<path d="M689 388 L707 388" stroke="#a81c3e" stroke-width="3" fill="none"/>
+<path d="M708 388 L726 388" stroke="#a81c3e" stroke-width="3" fill="none"/>
+<path d="M883 281 L926 261" stroke="#a81c3e" stroke-width="3" fill="none"/>
+<path d="M484 286 L581 286" stroke="#a81c3e" stroke-width="3" fill="none"/>
+<path d="M590 286 L578 278 L578 294 Z" fill="#a81c3e"/>
+<path d="M48 482 L1032 482" stroke="#d8d8dc" stroke-width="1" fill="none"/>
+<text x="48" y="522" fill="#66666b" font-size="20" font-weight="400" font-family="Manrope,Inter,Arial,sans-serif">Режим доступен для обложек, иллюстраций и баннеров РСЯ</text>
+</svg>

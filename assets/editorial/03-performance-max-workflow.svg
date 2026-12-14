@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 1080 580" width="1080" height="580">
+<title>От материалов компании к кампании</title>
+<rect x="0" y="0" width="1080" height="580" fill="#ffffff"/>
+<rect x="1" y="1" width="1078" height="578" rx="20" fill="#ffffff" stroke="#d8d8dc" stroke-width="1"/>
+<text x="48" y="77" fill="#343437" font-size="30" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">От материалов компании к кампании</text>
+<path d="M48 105 L1032 105" stroke="#d8d8dc" stroke-width="2" fill="none"/>
+<rect x="48" y="166" width="285" height="226" rx="17" fill="#ffffff" stroke="#d8d8dc" stroke-width="2"/>
+<text x="70" y="210" fill="#a81c3e" font-size="21" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">Исходные данные</text>
+<text x="70" y="267" fill="#343437" font-size="23" font-weight="400" font-family="Manrope,Inter,Arial,sans-serif">Сайт, план,</text>
+<text x="70" y="301" fill="#343437" font-size="23" font-weight="400" font-family="Manrope,Inter,Arial,sans-serif">бренд-гайд,</text>
+<text x="70" y="335" fill="#343437" font-size="23" font-weight="400" font-family="Manrope,Inter,Arial,sans-serif">изображения</text>
+<path d="M340 279 L374 279" stroke="#a81c3e" stroke-width="3" fill="none"/>
+<path d="M383 279 L371 271 L371 287 Z" fill="#a81c3e"/>
+<rect x="390" y="166" width="285" height="226" rx="17" fill="#f8e9ed" stroke="#d8d8dc" stroke-width="2"/>
+<text x="412" y="210" fill="#a81c3e" font-size="21" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">ИИ-помощник</text>
+<text x="412" y="267" fill="#343437" font-size="23" font-weight="400" font-family="Manrope,Inter,Arial,sans-serif">Описание бизнеса</text>
+<text x="412" y="301" fill="#343437" font-size="23" font-weight="400" font-family="Manrope,Inter,Arial,sans-serif">и предложения</text>
+<text x="412" y="335" fill="#343437" font-size="23" font-weight="400" font-family="Manrope,Inter,Arial,sans-serif">для кампании</text>
+<path d="M682 279 L716 279" stroke="#a81c3e" stroke-width="3" fill="none"/>
+<path d="M725 279 L713 271 L713 287 Z" fill="#a81c3e"/>
+<rect x="732" y="166" width="300" height="226" rx="17" fill="#ffffff" stroke="#d8d8dc" stroke-width="2"/>
+<text x="754" y="210" fill="#a81c3e" font-size="21" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">Рекламодатель</text>
+<text x="754" y="267" fill="#343437" font-size="23" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">Правит настройки,</text>
+<text x="754" y="301" fill="#343437" font-size="23" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">тексты и креативы</text>
+<path d="M48 482 L1032 482" stroke="#d8d8dc" stroke-width="1" fill="none"/>
+<text x="48" y="522" fill="#66666b" font-size="20" font-weight="400" font-family="Manrope,Inter,Arial,sans-serif">Перед запуском можно изменить бюджет, ставки и объявления</text>
+</svg>

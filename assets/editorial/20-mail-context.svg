@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 1080 580" width="1080" height="580">
+<title>Как работает блок «Контекст»</title>
+<rect x="0" y="0" width="1080" height="580" fill="#ffffff"/>
+<rect x="1" y="1" width="1078" height="578" rx="20" fill="#ffffff" stroke="#d8d8dc" stroke-width="1"/>
+<text x="48" y="77" fill="#343437" font-size="30" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">Как работает блок «Контекст»</text>
+<path d="M48 105 L1032 105" stroke="#d8d8dc" stroke-width="2" fill="none"/>
+<rect x="48" y="181" width="250" height="184" rx="17" fill="#ffffff" stroke="#d8d8dc" stroke-width="2"/>
+<text x="70" y="225" fill="#a81c3e" font-size="21" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">Публикация</text>
+<text x="70" y="282" fill="#343437" font-size="23" font-weight="400" font-family="Manrope,Inter,Arial,sans-serif">Новость</text>
+<text x="70" y="316" fill="#343437" font-size="23" font-weight="400" font-family="Manrope,Inter,Arial,sans-serif">или материал</text>
+<path d="M306 273 L356 273" stroke="#a81c3e" stroke-width="3" fill="none"/>
+<path d="M365 273 L353 265 L353 281 Z" fill="#a81c3e"/>
+<rect x="372" y="181" width="286" height="184" rx="17" fill="#f8e9ed" stroke="#d8d8dc" stroke-width="2"/>
+<text x="394" y="225" fill="#a81c3e" font-size="21" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">Discovery AI</text>
+<text x="394" y="282" fill="#343437" font-size="23" font-weight="400" font-family="Manrope,Inter,Arial,sans-serif">Собирает справку</text>
+<text x="394" y="316" fill="#343437" font-size="23" font-weight="400" font-family="Manrope,Inter,Arial,sans-serif">по теме</text>
+<path d="M666 273 L716 273" stroke="#a81c3e" stroke-width="3" fill="none"/>
+<path d="M725 273 L713 265 L713 281 Z" fill="#a81c3e"/>
+<rect x="732" y="166" width="300" height="94" rx="16" fill="#ffffff" stroke="#d8d8dc" stroke-width="2"/>
+<text x="753" y="216" fill="#343437" font-size="22" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">Предыстория</text>
+<rect x="732" y="286" width="300" height="94" rx="16" fill="#ffffff" stroke="#d8d8dc" stroke-width="2"/>
+<text x="753" y="336" fill="#343437" font-size="22" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">Связанные вопросы</text>
+<path d="M48 482 L1032 482" stroke="#d8d8dc" stroke-width="1" fill="none"/>
+<text x="48" y="522" fill="#66666b" font-size="20" font-weight="400" font-family="Manrope,Inter,Arial,sans-serif">Редакция проверяет готовую справку перед показом</text>
+</svg>

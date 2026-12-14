@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 1080 580" width="1080" height="580">
+<title>Что измеряет новый отчёт</title>
+<rect x="0" y="0" width="1080" height="580" fill="#ffffff"/>
+<rect x="1" y="1" width="1078" height="578" rx="20" fill="#ffffff" stroke="#d8d8dc" stroke-width="1"/>
+<text x="48" y="77" fill="#343437" font-size="30" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">Что измеряет новый отчёт</text>
+<path d="M48 105 L1032 105" stroke="#d8d8dc" stroke-width="2" fill="none"/>
+<rect x="48" y="146" width="984" height="68" rx="16" fill="#f8e9ed" stroke="#d8d8dc" stroke-width="2"/>
+<text x="75" y="186" fill="#343437" font-size="24" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">Тематические группы запросов в ИИ-поиске</text>
+<rect x="48" y="243" width="484" height="83" rx="15" fill="#ffffff" stroke="#d8d8dc" stroke-width="2"/>
+<circle cx="84" cy="284" r="12" fill="#a81c3e"/>
+<text x="112" y="279" fill="#343437" font-size="23" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">Показы</text>
+<text x="112" y="309" fill="#66666b" font-size="19" font-weight="400" font-family="Manrope,Inter,Arial,sans-serif">Появления сайта</text>
+<rect x="548" y="243" width="484" height="83" rx="15" fill="#ffffff" stroke="#d8d8dc" stroke-width="2"/>
+<circle cx="584" cy="284" r="12" fill="#a81c3e"/>
+<text x="612" y="279" fill="#343437" font-size="23" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">Клики</text>
+<text x="612" y="309" fill="#66666b" font-size="19" font-weight="400" font-family="Manrope,Inter,Arial,sans-serif">Переходы на сайт</text>
+<rect x="48" y="348" width="484" height="83" rx="15" fill="#ffffff" stroke="#d8d8dc" stroke-width="2"/>
+<circle cx="84" cy="389" r="12" fill="#a81c3e"/>
+<text x="112" y="384" fill="#343437" font-size="23" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">CTR</text>
+<text x="112" y="414" fill="#66666b" font-size="19" font-weight="400" font-family="Manrope,Inter,Arial,sans-serif">Доля кликов</text>
+<rect x="548" y="348" width="484" height="83" rx="15" fill="#ffffff" stroke="#d8d8dc" stroke-width="2"/>
+<circle cx="584" cy="389" r="12" fill="#a81c3e"/>
+<text x="612" y="384" fill="#343437" font-size="23" font-weight="700" font-family="Manrope,Inter,Arial,sans-serif">Доля ответов</text>
+<text x="612" y="414" fill="#66666b" font-size="19" font-weight="400" font-family="Manrope,Inter,Arial,sans-serif">Ответы ИИ со ссылкой</text>
+<path d="M48 482 L1032 482" stroke="#d8d8dc" stroke-width="1" fill="none"/>
+<text x="48" y="522" fill="#66666b" font-size="20" font-weight="400" font-family="Manrope,Inter,Arial,sans-serif">Показатели относятся к AI Overviews и AI Mode</text>
+</svg>
